@@ -14,7 +14,7 @@ from datasets import Dataset, load_dataset
 
 
 def load_squad(split: str = "validation") -> Dataset:
-    """Loading one split of SQuAD v1.1 (downloaded once, then read from cache)."""
+    #It downloads SQuAD from the internet and we get all 10,570 questions with their paragraphs
     return load_dataset("rajpurkar/squad", split=split)
 
 
