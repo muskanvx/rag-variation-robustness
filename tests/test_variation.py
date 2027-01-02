@@ -4,7 +4,7 @@ from src.variation import to_uk_english
 def test_simple_spelling_change():
     text, changes = to_uk_english("What color is the flag?")
     assert text == "What colour is the flag?"
-    assert changes == ["color"]
+    assert changes == ["color"]      #changes records original US word and not the UK replacement
 
 
 def test_word_inside_other_word_is_not_changed():
@@ -24,3 +24,7 @@ def test_first_word_keeps_capital_letter():
     assert text == "Colour of the flag?"
     assert changes == ["color"]
 
+def test_multiword_phrase():
+    text, changes = to_uk_english("Where is the parking lot?")
+    assert text == "Where is the car park?"
+    assert changes == ["parking lot"]
