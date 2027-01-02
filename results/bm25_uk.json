@@ -1,0 +1,9 @@
+{
+  "retriever": "bm25",
+  "variant": "uk",
+  "n_questions": 500,
+  "recall@1": 0.742,
+  "recall@5": 0.91,
+  "recall@10": 0.928,
+  "mrr@10": 0.8145
+}
